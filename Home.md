@@ -64,4 +64,7 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 
 ![Diagrama de Casos de Uso](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkURwObnnvFYMFN_rwRXxWY53BUboS-DnDI_UqZt2NxU5snKKgCtH8KmnBL9vi0SVIk67EozP4Y04-d-EoVNXaSIShG3KtETIY4LkcwAgcZV7vOx0Ay_v5q4hupt_Jwlrx-vb55F3ajvV5OGQfZXwHJYeaMYKScTkDnSxM1IX8tHmWU1NNEBuObLvL6ERc/s1600/diagrama_casos_de_uso.png)
 
+### Tecnologias
+
+
 
