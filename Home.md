@@ -164,137 +164,136 @@ As funcionalidades da aplicação bem como a interação do usuário com elas s�
 
 - **[Streamlit](https://streamlit.io/)**: é uma biblioteca de código aberto que facilita a criação de aplicações web em Python sem exigir experiência de front-end.
 
-### Documentação do Sistema
+### Manual de Utilização para Usuários Contemplados
 
----
 
-#### Requisito Funcional RF01: Carregar Arquivos
+`#### Requisito Funcional RF01: Carregar Arquivos`
 
-**Descrição:**  
-O sistema deve permitir ao usuário carregar arquivos nos formatos .txt e .pdf.
+`**Descrição:**  `
+`O sistema deve permitir ao usuário carregar arquivos nos formatos .txt e .pdf.`
 
-**Passos:**
+`**Passos:**`
 
-1. O usuário navega até a interface de carregamento de arquivos.
-2. O usuário clica no botão de "Carregar Arquivo".
-3. O sistema abre uma janela para o usuário selecionar um arquivo de seu dispositivo.
-4. O usuário seleciona um arquivo no formato .txt ou .pdf e clica em "Abrir".
-5. O sistema valida o formato do arquivo.
-6. O sistema carrega o arquivo e confirma o carregamento com uma mensagem ao usuário.
+`1. O usuário navega até a interface de carregamento de arquivos.`
+`2. O usuário clica no botão de "Carregar Arquivo".`
+`3. O sistema abre uma janela para o usuário selecionar um arquivo de seu dispositivo.`
+`4. O usuário seleciona um arquivo no formato .txt ou .pdf e clica em "Abrir".`
+`5. O sistema valida o formato do arquivo.`
+`6. O sistema carrega o arquivo e confirma o carregamento com uma mensagem ao usuário.`
 
-**Exceções ou Potenciais Problemas:**
+`**Exceções ou Potenciais Problemas:**`
 
-- **C1: Arquivo em formato inválido.**
-  - **Passo 1:** Exibir mensagem de erro informando que o formato do arquivo não é suportado.
-  - **É porque:** O sistema só aceita arquivos nos formatos .txt e .pdf.
+`- **C1: Arquivo em formato inválido.**`
+  `- **Passo 1:** Exibir mensagem de erro informando que o formato do arquivo não é suportado.`
+  `- **É porque:** O sistema só aceita arquivos nos formatos .txt e .pdf.`
 
----
+`---`
 
-#### Requisito Funcional RF02: Armazenar Arquivos
+`#### Requisito Funcional RF02: Armazenar Arquivos`
 
-**Descrição:**  
-O sistema deve armazenar os arquivos carregados no banco de dados vetorial.
+`**Descrição:**  `
+`O sistema deve armazenar os arquivos carregados no banco de dados vetorial.`
 
-**Passos:**
+`**Passos:**`
 
-1. Após carregar o arquivo, o sistema processa e extrai o conteúdo do arquivo.
-2. O sistema converte o conteúdo em vetores.
-3. O sistema armazena esses vetores no banco de dados vetorial.
+`1. Após carregar o arquivo, o sistema processa e extrai o conteúdo do arquivo.`
+`2. O sistema converte o conteúdo em vetores.`
+`3. O sistema armazena esses vetores no banco de dados vetorial.`
 
-**Exceções ou Potenciais Problemas:**
+`**Exceções ou Potenciais Problemas:**`
 
-- **C1: Falha ao processar o arquivo.**
-  - **Passo 1:** Exibir mensagem de erro ao usuário informando a falha.
-  - **É porque:** Pode haver problemas de leitura ou formatação no arquivo.
+`- **C1: Falha ao processar o arquivo.**`
+  `- **Passo 1:** Exibir mensagem de erro ao usuário informando a falha.`
+  `- **É porque:** Pode haver problemas de leitura ou formatação no arquivo.`
 
----
+`---`
 
-#### Requisito Funcional RF03: Selecionar um LLM
+`#### Requisito Funcional RF03: Selecionar um LLM`
 
-**Descrição:**  
-O sistema deve permitir ao usuário selecionar um LLM (Large Language Model).
+`**Descrição:**  `
+`O sistema deve permitir ao usuário selecionar um LLM (Large Language Model).`
 
-**Passos:**
+`**Passos:**`
 
-1. O usuário acessa a interface de seleção de LLM.
-2. O usuário escolhe um LLM da lista fornecida.
-3. O usuário confirma a seleção clicando em "Selecionar".
+`1. O usuário acessa a interface de seleção de LLM.`
+`2. O usuário escolhe um LLM da lista fornecida.`
+`3. O usuário confirma a seleção clicando em "Selecionar".`
 
----
+`---`
 
-#### Requisito Funcional RF04: Enviar Pergunta
+`#### Requisito Funcional RF04: Enviar Pergunta`
 
-**Descrição:**  
-O sistema deve permitir que o usuário envie uma pergunta sobre os documentos carregados.
+`**Descrição:**  `
+`O sistema deve permitir que o usuário envie uma pergunta sobre os documentos carregados.`
 
-**Passos:**
+`**Passos:**`
 
-1. O usuário navega até a interface de perguntas.
-2. O usuário insere a pergunta no campo apropriado.
-3. O usuário clica no botão "Enviar".
-4. O sistema processa a pergunta e busca respostas no banco de dados vetorial utilizando o LLM selecionado.
+`1. O usuário navega até a interface de perguntas.`
+`2. O usuário insere a pergunta no campo apropriado.`
+`3. O usuário clica no botão "Enviar".`
+`4. O sistema processa a pergunta e busca respostas no banco de dados vetorial utilizando o LLM selecionado.`
 
-**Exceções ou Potenciais Problemas:**
+`**Exceções ou Potenciais Problemas:**`
 
-- **C1: Pergunta não compreendida pelo LLM.**
-  - **Passo 1:** Exibir mensagem sugerindo ao usuário reformular a pergunta.
-  - **É porque:** A pergunta pode estar mal formulada ou fora do escopo do LLM.
+`- **C1: Pergunta não compreendida pelo LLM.**`
+  `- **Passo 1:** Exibir mensagem sugerindo ao usuário reformular a pergunta.`
+  `- **É porque:** A pergunta pode estar mal formulada ou fora do escopo do LLM.`
 
----
+`---`
 
-#### Requisito Funcional RF05: Visualizar Resposta
+`#### Requisito Funcional RF05: Visualizar Resposta`
 
-**Descrição:**  
-O sistema deve permitir que o usuário visualize a resposta feita à aplicação.
+`**Descrição:**  `
+`O sistema deve permitir que o usuário visualize a resposta feita à aplicação.`
 
-**Passos:**
+`**Passos:**`
 
-1. Após processar a pergunta, o sistema exibe a resposta na interface do usuário.
-2. O usuário visualiza a resposta apresentada.
+`1. Após processar a pergunta, o sistema exibe a resposta na interface do usuário.`
+`2. O usuário visualiza a resposta apresentada.`
 
----
+`---`
 
-#### Requisito Funcional RF06: Armazenar Histórico de Perguntas
+`#### Requisito Funcional RF06: Armazenar Histórico de Perguntas`
 
-**Descrição:**  
-O sistema deve armazenar na sessão de usuário as perguntas já respondidas pela aplicação.
+`**Descrição:**  `
+`O sistema deve armazenar na sessão de usuário as perguntas já respondidas pela aplicação.`
 
-**Passos:**
+`**Passos:**`
 
-1. Após responder a pergunta, o sistema armazena a pergunta e a resposta no histórico da sessão do usuário.
-2. O usuário pode acessar o histórico a qualquer momento durante a sessão.
+`1. Após responder a pergunta, o sistema armazena a pergunta e a resposta no histórico da sessão do usuário.`
+`2. O usuário pode acessar o histórico a qualquer momento durante a sessão.`
 
----
+`---`
 
-#### Requisito Funcional RF07: Visualizar Contexto da Resposta
+`#### Requisito Funcional RF07: Visualizar Contexto da Resposta`
 
-**Descrição:**  
-O sistema deve permitir que o usuário visualize os fragmentos de documentos recuperados no banco de dados vetorial que foram utilizados pelo LLM como contexto para a elaboração da resposta.
+`**Descrição:**  `
+`O sistema deve permitir que o usuário visualize os fragmentos de documentos recuperados no banco de dados vetorial que foram utilizados pelo LLM como contexto para a elaboração da resposta.`
 
-**Passos:**
+`**Passos:**`
 
-1. O sistema exibe a resposta ao usuário.
-2. Junto à resposta, o sistema apresenta os fragmentos de documentos utilizados como contexto.
-3. O usuário pode visualizar esses fragmentos para entender melhor a resposta.
+`1. O sistema exibe a resposta ao usuário.`
+`2. Junto à resposta, o sistema apresenta os fragmentos de documentos utilizados como contexto.`
+`3. O usuário pode visualizar esses fragmentos para entender melhor a resposta.`
 
----
+`---`
 
-#### Requisito Funcional RF08: Limpar Banco de Dados Vetorial
+`#### Requisito Funcional RF08: Limpar Banco de Dados Vetorial`
 
-**Descrição:**  
-O sistema deve permitir que o usuário remova todos os documentos armazenados no banco de dados vetorial.
+`**Descrição:**  `
+`O sistema deve permitir que o usuário remova todos os documentos armazenados no banco de dados vetorial.`
 
-**Passos:**
+`**Passos:**`
 
-1. O usuário navega até a interface de gerenciamento do banco de dados vetorial.
-2. O usuário clica no botão "Limpar Banco de Dados".
-3. O sistema solicita confirmação do usuário.
-4. O usuário confirma a ação.
-5. O sistema remove todos os documentos do banco de dados vetorial.
+`1. O usuário navega até a interface de gerenciamento do banco de dados vetorial.`
+`2. O usuário clica no botão "Limpar Banco de Dados".`
+`3. O sistema solicita confirmação do usuário.`
+`4. O usuário confirma a ação.`
+`5. O sistema remove todos os documentos do banco de dados vetorial.`
 
-**Exceções ou Potenciais Problemas:**
+`**Exceções ou Potenciais Problemas:**`
 
-- **C1: Falha ao limpar o banco de dados.**
-  - **Passo 1:** Exibir mensagem de erro informando a falha na operação.
-  - **É porque:** Pode haver problemas de conexão ou permissões insuficientes.
+`- **C1: Falha ao limpar o banco de dados.**`
+  `- **Passo 1:** Exibir mensagem de erro informando a falha na operação.`
+  `- **É porque:** Pode haver problemas de conexão ou permissões insuficientes.`
 
