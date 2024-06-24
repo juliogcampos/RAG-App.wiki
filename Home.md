@@ -1,5 +1,10 @@
 # RAG App
 
-## Breve descrição
+## Breve Descrição
 
-## Visão do projeto
+## Visão de Projeto
+
+### Cenário Positivo 1
+### Cenário Positivo 1
+### Cenário Negativo 2
+### Cenário Negativo 2
