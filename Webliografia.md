@@ -1,5 +1,3 @@
-## Referências
-
 GAO et al. **Retrieval-Augmented Generation for Large Language Models: A Survey**. 2023. Disponível em: <<https://arxiv.org/abs/2312.10997>>. Acesso em: 23 junho 2024.
 
 LANGCHAIN. **Build a Retrieval Augmented Generation (RAG) App**. Disponível em: <<https://python.langchain.com/v0.2/docs/tutorials/rag/>>. Acesso em: 23 junho 2024.
