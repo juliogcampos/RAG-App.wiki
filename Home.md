@@ -6,9 +6,9 @@
 
 - A aplicação é direcionada para pesquisadores e usuários leigos. O sistema possui uma interface que possibilita ao usuário carregar documentos privados como arquivos de texto (.txt) e pdfs. Também permite que o usuário faça perguntas sobre os documentos carregados. O sistema gera respostas a partir de recuperação de informações contidas nos documentos.
 
-- O programa foi desenvolvido em linguagem Python, com tecnologias e frameworks de código aberto que estão em constante evolução, acompanhando o estado da arte e, dessa forma, poderá ter uma vida útil de curto a médio prazo.
+- Vale ressaltar que a aplicação foi desenvolvida para realizar RAG apenas em LLMs de código aberto. Outro ponto a ser considerado é que o programa condiciona o LLM a responder perguntas relacionadas apenas aos documentos carregados pelo usuário. Ele não permite que o modelo responda perguntas sobre informações que não estão presentes nos documentos carregados.
 
-- O sistema foi desenvolvido para funcionar em LLMs de código aberto. Ele condiciona o LLM a responder apenas perguntas relacionadas aos documentos carregados pelo usuário.
+- O sistema foi desenvolvido em linguagem Python, com tecnologias e frameworks de código aberto que estão em constante evolução, acompanhando o estado da arte e, dessa forma, poderá ter uma vida útil de curto a médio prazo.
 
 ## Visão de Projeto
 
