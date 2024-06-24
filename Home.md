@@ -8,7 +8,7 @@
 
 - Vale ressaltar que a aplicação foi desenvolvida para realizar RAG apenas em LLMs de código aberto. Outro ponto a ser considerado é que o programa condiciona o LLM a responder perguntas relacionadas apenas aos documentos carregados pelo usuário. Ele não permite que o modelo responda perguntas sobre informações que não estão presentes nos documentos carregados.
 
-- O sistema foi desenvolvido em linguagem Python, com tecnologias e frameworks de código aberto que estão em constante evolução, acompanhando o estado da arte e, dessa forma, poderá ter uma vida útil de curto a médio prazo.
+- O sistema foi desenvolvido em linguagem Python, com tecnologias e frameworks de código aberto que estão em constante evolução, acompanhando o estado da arte. 
 
 ## Visão de Projeto
 
@@ -53,26 +53,26 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 - **RNF02**: O sistema deve ser integrado a uma ferramenta que permita executar grandes modelos de linguagem de código aberto em uma CPU.
 - **RNF03**: O sistema deve ser desenvolvido em linguagem Python.
 - **RNF04**: O sistema deve utilizar o framework Langchain para simplificar a criação da aplicação usando LLMs.
-
+- **RNF04**: O sistema deve utilizar o framework Langchain para simplificar a criação da aplicação usando LLMs.
 ## Manual de Utilização para Usuários Contemplados
 
 ### Arquitetura de Software
 
 - A figura abaixo apresenta a estrutura principal da aplicação, incluindo seus componentes e relações. O RAG App é o componente central da arquitetura. Ele se conecta ao servidor local do Ollama por meio de uma REST API para obter dados sobre os modelos baixados pelo usuário. Essas informações são utilizadas para carregar a interface da aplicação, permitindo que o usuário selecione um modelo e envie perguntas. Além disso, o sistema é responsável pela criação de um banco de dados vetorial, onde os documentos carregados pelo usuário são armazenados em pedaços menores (chunks).
 
-- O Ollama desempenha um papel crucial no processamento das consultas e na geração de respostas com base no LLM. Essa ferramenta permite baixar grandes modelos de linguagem de código aberto e executá-los localmente.
+- O Ollama é o componente responsável pelo processamento das consultas e geração de respostas com base no LLM. Essa ferramenta permite baixar grandes modelos de linguagem de código aberto e executá-los localmente.
 
 ![Arquitetura de software](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZGux7o2dAXsrEKjCTIlrqgbGs7Hh_htJhGbC4J-C2LJl5SuybRw089PPHWrZNIwr02mjbnuGmNxLipEI_0TWYJk-k2-wYyQxUBZmXscz-3J2yVHxen2i1qj6rr5mmF1Eq0nMAVsdYq2ow3DkdGK0-kcPEP7WudjAzO8bMVtwk-2RD40PCQ4O-EUT-oEdr/s1600/arquitetura.drawio.png)
 
-
 ### Diagrama de Casos de Uso
+
+As funcionalidades da aplicação bem como a interação do usuário com elas são apresentadas na figura abaixo, que apresenta o diagrama de casos de uso. Na figura, é possível visualizar as interações do usuário com o sistema através de funcionalidades disponibilizadas pela aplicação.
 
 ![Diagrama de Casos de Uso](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkURwObnnvFYMFN_rwRXxWY53BUboS-DnDI_UqZt2NxU5snKKgCtH8KmnBL9vi0SVIk67EozP4Y04-d-EoVNXaSIShG3KtETIY4LkcwAgcZV7vOx0Ay_v5q4hupt_Jwlrx-vb55F3ajvV5OGQfZXwHJYeaMYKScTkDnSxM1IX8tHmWU1NNEBuObLvL6ERc/s1600/diagrama_casos_de_uso.png)
 
 ### Tecnologias
 
-- **Chroma DB**: é uma banco de dados vetorial que armazena textos e lida com a conversão desses textos em embeddings (representações numéricas) automaticamente. Ele é projetado especificamente para armazenar e recuperar embeddings eficientemente, permitindo pesquisas rápidas e precisas em documentos de texto
+- **[Ollama](https://ollama.com/)**: Para executar You should have at least 8 GB of RAM available to run the 7B models, 
 
-- **Ollama**: Para executar You should have at least 8 GB of RAM available to run the 7B models, 
-
+- **[Chroma DB](https://www.trychroma.com/)**: é uma banco de dados vetorial que armazena textos e lida com a conversão desses textos em embeddings (representações numéricas) automaticamente. Ele é projetado especificamente para armazenar e recuperar embeddings eficientemente, permitindo pesquisas rápidas e precisas em documentos de texto
 
