@@ -56,6 +56,10 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 
 ## Manual de Utilização para Usuários Contemplados
 
+### Arquitetura
+
+![Arquitetura de software](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzUtc9yJpS5Zc4u8OKKvJMNbcCdt57q2Wz1H0Rhsrguy4JdqU1G90dpAXDwpwSpxCUs7JBpKHmheTpLSpivds_7fNvFyWW4M0LHJf13QFjERZtddVPKVf8f47zVnKo3K5OEYGBpoSL_g6k5W8_2Kdae32OCAI4vStI5HcuyCMKOv4Y5dcqlVD-fwtJdtaV/s1600/arquitetura.drawio.png)
+
 ### Diagrama de Casos de Uso
 
 ![Diagrama de Casos de Uso](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheA4zcr3nZwTjsBCZnrR640HZEzMgojQGtuXxG0Nlp19Va3ufepI42-dPpqSaza6qimEo41-umwU4Log1nG7bzNbGE5mBqg6uxg4kc-aj13NA1A8SvSwU3mURdBH97EoTQTdmXjF3DI8XhrjuLH3JavHTiheAwZvD9xODz8pvJUgxntH4r6hyEOunh5a6x/s546/diagrama_casos_de_uso.png)
