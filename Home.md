@@ -166,136 +166,88 @@ As funcionalidades da aplicação bem como a interação do usuário com elas s�
 
 ### Manual de Utilização para Usuários Contemplados
 
-`
+```markdown
+{ 
+  Guia de Instruções:
+  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  Para [Tarefa A: Carregar Arquivos] faça:
+  Passo 1: O usuário navega até a interface de carregamento de arquivos.
+  Passo 2: O usuário clica no botão de "Carregar Arquivo".
+  Passo 3: O sistema abre uma janela para o usuário selecionar um arquivo de seu dispositivo.
+  Passo 4: O usuário seleciona um arquivo no formato .txt ou .pdf e clica em "Abrir".
+  Passo 5: O sistema valida o formato do arquivo.
+  Passo 6: O sistema carrega o arquivo e confirma o carregamento com uma mensagem ao usuário.
 
-#### Requisito Funcional RF01: Carregar Arquivos
+  Exceções ou potenciais problemas:
+  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  Se [Condição Prevista C1: Arquivo em formato inválido]
+     {
+     Então faça: 
+     Passo 1: Exibir mensagem de erro informando que o formato do arquivo não é suportado.
+     É porque: O sistema só aceita arquivos nos formatos .txt e .pdf. 
+     } 
 
-**Descrição:**  
-O sistema deve permitir ao usuário carregar arquivos nos formatos .txt e .pdf.
+  Para [Tarefa B: Armazenar Arquivos] faça:
+  Passo 1: Após carregar o arquivo, o sistema processa e extrai o conteúdo do arquivo.
+  Passo 2: O sistema converte o conteúdo em vetores.
+  Passo 3: O sistema armazena esses vetores no banco de dados vetorial.
 
-**Passos:**
+  Exceções ou potenciais problemas:
+  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  Se [Condição Prevista C1: Falha ao processar o arquivo]
+     {
+     Então faça: 
+     Passo 1: Exibir mensagem de erro ao usuário informando a falha.
+     É porque: Pode haver problemas de leitura ou formatação no arquivo. 
+     } 
 
-1. O usuário navega até a interface de carregamento de arquivos.
-2. O usuário clica no botão de "Carregar Arquivo".
-3. O sistema abre uma janela para o usuário selecionar um arquivo de seu dispositivo.
-4. O usuário seleciona um arquivo no formato .txt ou .pdf e clica em "Abrir".
-5. O sistema valida o formato do arquivo.
-6. O sistema carrega o arquivo e confirma o carregamento com uma mensagem ao usuário.
+  Para [Tarefa C: Selecionar um LLM] faça:
+  Passo 1: O usuário acessa a interface de seleção de LLM.
+  Passo 2: O usuário escolhe um LLM da lista fornecida.
+  Passo 3: O usuário confirma a seleção clicando em "Selecionar".
 
-**Exceções ou Potenciais Problemas:**
+  Para [Tarefa D: Enviar Pergunta] faça:
+  Passo 1: O usuário navega até a interface de perguntas.
+  Passo 2: O usuário insere a pergunta no campo apropriado.
+  Passo 3: O usuário clica no botão "Enviar".
+  Passo 4: O sistema processa a pergunta e busca respostas no banco de dados vetorial utilizando o LLM selecionado.
 
-- **C1: Arquivo em formato inválido.**
-  - **Passo 1:** Exibir mensagem de erro informando que o formato do arquivo não é suportado.
-  - **É porque:** O sistema só aceita arquivos nos formatos .txt e .pdf.
+  Exceções ou potenciais problemas:
+  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  Se [Condição Prevista C1: Pergunta não compreendida pelo LLM]
+     {
+     Então faça: 
+     Passo 1: Exibir mensagem sugerindo ao usuário reformular a pergunta.
+     É porque: A pergunta pode estar mal formulada ou fora do escopo do LLM. 
+     } 
 
----
+  Para [Tarefa E: Visualizar Resposta] faça:
+  Passo 1: Após processar a pergunta, o sistema exibe a resposta na interface do usuário.
+  Passo 2: O usuário visualiza a resposta apresentada.
 
-#### Requisito Funcional RF02: Armazenar Arquivos
+  Para [Tarefa F: Armazenar Histórico de Perguntas] faça:
+  Passo 1: Após responder a pergunta, o sistema armazena a pergunta e a resposta no histórico da sessão do usuário.
+  Passo 2: O usuário pode acessar o histórico a qualquer momento durante a sessão.
 
-**Descrição:**  
-O sistema deve armazenar os arquivos carregados no banco de dados vetorial.
+  Para [Tarefa G: Visualizar Contexto da Resposta] faça:
+  Passo 1: O sistema exibe a resposta ao usuário.
+  Passo 2: Junto à resposta, o sistema apresenta os fragmentos de documentos utilizados como contexto.
+  Passo 3: O usuário pode visualizar esses fragmentos para entender melhor a resposta.
 
-**Passos:**
+  Para [Tarefa H: Limpar Banco de Dados Vetorial] faça:
+  Passo 1: O usuário navega até a interface de gerenciamento do banco de dados vetorial.
+  Passo 2: O usuário clica no botão "Limpar Banco de Dados".
+  Passo 3: O sistema solicita confirmação do usuário.
+  Passo 4: O usuário confirma a ação.
+  Passo 5: O sistema remove todos os documentos do banco de dados vetorial.
 
-1. Após carregar o arquivo, o sistema processa e extrai o conteúdo do arquivo.
-2. O sistema converte o conteúdo em vetores.
-3. O sistema armazena esses vetores no banco de dados vetorial.
-
-**Exceções ou Potenciais Problemas:**
-
-- **C1: Falha ao processar o arquivo.**
-  - **Passo 1:** Exibir mensagem de erro ao usuário informando a falha.
-  - **É porque:** Pode haver problemas de leitura ou formatação no arquivo.
-
----
-
-#### Requisito Funcional RF03: Selecionar um LLM
-
-**Descrição:**  
-O sistema deve permitir ao usuário selecionar um LLM (Large Language Model).
-
-**Passos:**
-
-1. O usuário acessa a interface de seleção de LLM.
-2. O usuário escolhe um LLM da lista fornecida.
-3. O usuário confirma a seleção clicando em "Selecionar".
-
----
-
-#### Requisito Funcional RF04: Enviar Pergunta
-
-**Descrição:**  
-O sistema deve permitir que o usuário envie uma pergunta sobre os documentos carregados.
-
-**Passos:**
-
-1. O usuário navega até a interface de perguntas.
-2. O usuário insere a pergunta no campo apropriado.
-3. O usuário clica no botão "Enviar".
-4. O sistema processa a pergunta e busca respostas no banco de dados vetorial utilizando o LLM selecionado.
-
-**Exceções ou Potenciais Problemas:**
-
-- **C1: Pergunta não compreendida pelo LLM.**
-  - **Passo 1:** Exibir mensagem sugerindo ao usuário reformular a pergunta.
-  - **É porque:** A pergunta pode estar mal formulada ou fora do escopo do LLM.
-
----
-
-#### Requisito Funcional RF05: Visualizar Resposta
-
-**Descrição:**  
-O sistema deve permitir que o usuário visualize a resposta feita à aplicação.
-
-**Passos:**
-
-1. Após processar a pergunta, o sistema exibe a resposta na interface do usuário.
-2. O usuário visualiza a resposta apresentada.
-
----
-
-#### Requisito Funcional RF06: Armazenar Histórico de Perguntas
-
-**Descrição:**  
-O sistema deve armazenar na sessão de usuário as perguntas já respondidas pela aplicação.
-
-**Passos:**
-
-1. Após responder a pergunta, o sistema armazena a pergunta e a resposta no histórico da sessão do usuário.
-2. O usuário pode acessar o histórico a qualquer momento durante a sessão.
-
----
-
-#### Requisito Funcional RF07: Visualizar Contexto da Resposta
-
-**Descrição:**  
-O sistema deve permitir que o usuário visualize os fragmentos de documentos recuperados no banco de dados vetorial que foram utilizados pelo LLM como contexto para a elaboração da resposta.
-
-**Passos:**
-
-1. O sistema exibe a resposta ao usuário.
-2. Junto à resposta, o sistema apresenta os fragmentos de documentos utilizados como contexto.
-3. O usuário pode visualizar esses fragmentos para entender melhor a resposta.
-
----
-
-#### Requisito Funcional RF08: Limpar Banco de Dados Vetorial
-
-**Descrição:**  
-O sistema deve permitir que o usuário remova todos os documentos armazenados no banco de dados vetorial.
-
-**Passos:**
-
-1. O usuário navega até a interface de gerenciamento do banco de dados vetorial.
-2. O usuário clica no botão "Limpar Banco de Dados".
-3. O sistema solicita confirmação do usuário.
-4. O usuário confirma a ação.
-5. O sistema remove todos os documentos do banco de dados vetorial.
-
-**Exceções ou Potenciais Problemas:**
-
-- **C1: Falha ao limpar o banco de dados.**
-  - **Passo 1:** Exibir mensagem de erro informando a falha na operação.
-  - **É porque:** Pode haver problemas de conexão ou permissões insuficientes.
-
-`
+  Exceções ou potenciais problemas:
+  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  Se [Condição Prevista C1: Falha ao limpar o banco de dados]
+     {
+     Então faça: 
+     Passo 1: Exibir mensagem de erro informando a falha na operação.
+     É porque: Pode haver problemas de conexão ou permissões insuficientes. 
+     } 
+}
+```
