@@ -63,11 +63,13 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 
 - O Ollama é o componente responsável pelo processamento das consultas e geração de respostas com base no LLM. Essa ferramenta permite baixar grandes modelos de linguagem de código aberto e executá-los localmente.
 
+
 ![Arquitetura de software](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZGux7o2dAXsrEKjCTIlrqgbGs7Hh_htJhGbC4J-C2LJl5SuybRw089PPHWrZNIwr02mjbnuGmNxLipEI_0TWYJk-k2-wYyQxUBZmXscz-3J2yVHxen2i1qj6rr5mmF1Eq0nMAVsdYq2ow3DkdGK0-kcPEP7WudjAzO8bMVtwk-2RD40PCQ4O-EUT-oEdr/s1600/arquitetura.drawio.png)
 
 ### Diagrama de Casos de Uso
 
 As funcionalidades da aplicação bem como a interação do usuário com elas são apresentadas na figura abaixo, que apresenta o diagrama de casos de uso. Na figura, é possível visualizar as interações do usuário com o sistema através de funcionalidades disponibilizadas pela aplicação.
+
 
 ![Diagrama de Casos de Uso](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkURwObnnvFYMFN_rwRXxWY53BUboS-DnDI_UqZt2NxU5snKKgCtH8KmnBL9vi0SVIk67EozP4Y04-d-EoVNXaSIShG3KtETIY4LkcwAgcZV7vOx0Ay_v5q4hupt_Jwlrx-vb55F3ajvV5OGQfZXwHJYeaMYKScTkDnSxM1IX8tHmWU1NNEBuObLvL6ERc/s1600/diagrama_casos_de_uso.png)
 
