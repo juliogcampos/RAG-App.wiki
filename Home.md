@@ -58,7 +58,7 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 
 ### Arquitetura
 
-![Arquitetura de software](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzUtc9yJpS5Zc4u8OKKvJMNbcCdt57q2Wz1H0Rhsrguy4JdqU1G90dpAXDwpwSpxCUs7JBpKHmheTpLSpivds_7fNvFyWW4M0LHJf13QFjERZtddVPKVf8f47zVnKo3K5OEYGBpoSL_g6k5W8_2Kdae32OCAI4vStI5HcuyCMKOv4Y5dcqlVD-fwtJdtaV/s1600/arquitetura.drawio.png)
+![Arquitetura de software](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZGux7o2dAXsrEKjCTIlrqgbGs7Hh_htJhGbC4J-C2LJl5SuybRw089PPHWrZNIwr02mjbnuGmNxLipEI_0TWYJk-k2-wYyQxUBZmXscz-3J2yVHxen2i1qj6rr5mmF1Eq0nMAVsdYq2ow3DkdGK0-kcPEP7WudjAzO8bMVtwk-2RD40PCQ4O-EUT-oEdr/s1600/arquitetura.drawio.png)
 
 ### Diagrama de Casos de Uso
 
