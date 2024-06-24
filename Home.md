@@ -29,5 +29,7 @@ Pedro é estudante e deseja utilizar o aplicativo RAG para consultar seus docume
 
 Cíntia é uma advogada que utiliza o aplicativo RAG para consultar documentos jurídicos relevantes para seus casos. Ela carrega diversos contratos, petições e decisões judiciais no sistema e formula perguntas específicas relacionadas a esses documentos. No entanto, em uma ocasião, Cíntia faz uma pergunta sobre um assunto que não está abordado nos documentos carregados. Para sua surpresa, o sistema responde: "Não existem informações sobre os documentos consultados." Cíntia fica perplexa, pois esperava encontrar alguma referência relevante, mas percebe que o aplicativo não possui dados sobre o tema específico de sua pergunta.
 
+## Documentação Técnica do Projeto
 
+## Manual de Utilização para Usuários Contemplados
 
