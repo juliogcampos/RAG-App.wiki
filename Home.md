@@ -43,8 +43,9 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 - **RF03**: Selecionar um LLM. O sistema deve permitir ao usuário selecionar um LLM.
 - **RF04**: Enviar pergunta. O sistema deve permitir que o usuário envie uma pergunta sobre os documentos carregados.
 - **RF05**: Visualizar resposta. O sistema deve permitir que o usuário visualize a resposta feita à aplicação.
-- **RF06**: Visualizar contexto da resposta. O sistema deve permitir que o usuário visualize os fragmentos de documentos recuperados no banco de dados vetorial que foram utilizados pelo LLM como contexto para a elaboração da resposta.
-- **RF07**: Limpar banco de dados vetorial. O sistema deve permitir que o usuário remova todos os documentos armazenados no banco de dados vetorial.
+- **RF06**: Armazenar histórico de perguntas. O sistema deve armazenar na sessão de usuário as perguntas já respondidas pela aplicação.
+- **RF07**: Visualizar contexto da resposta. O sistema deve permitir que o usuário visualize os fragmentos de documentos recuperados no banco de dados vetorial que foram utilizados pelo LLM como contexto para a elaboração da resposta.
+- **RF08**: Limpar banco de dados vetorial. O sistema deve permitir que o usuário remova todos os documentos armazenados no banco de dados vetorial.
 
 ### Requisitos não funcionais
 
