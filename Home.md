@@ -42,12 +42,16 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
  - **RF01**: Carregar arquivos. O sistema deve permitir ao usuário carregar arquivos nos formatos .txt e .pdf.
  - **RF02**: Armazenar arquivos. O sistema deve armazenar os arquivos carregados no banco de dados vetorial.
  - **RF03**: Selecionar um LLM. O sistema deve permitir ao usuário selecionar um LLM.
- - **RF04**: Apagar banco. O sistema deve permitir que o usuário remova todos os documentos armazenados no banco de dados vetorial.
- - **RF05**: Fazer pergunta. O sistema deve permitir que o usuário faça uma pergunta sobre os documentos carregados.
- - **RF06**: Visualizar resposta. O sistema deve permitir que o usuário visualize a resposta feita à aplicação.
- - **RF07**: Visualizar contexto da resposta. O sistema deve permitir que o usuário visualize os fragmentos de documentos recuperados no banco de dados vetorial que foram utilizados pelo LLM como contexto para a elaboração da resposta.
+ - **RF04**: Fazer pergunta. O sistema deve permitir que o usuário faça uma pergunta sobre os documentos carregados.
+ - **RF05**: Visualizar resposta. O sistema deve permitir que o usuário visualize a resposta feita à aplicação.
+ - **RF06**: Visualizar contexto da resposta. O sistema deve permitir que o usuário visualize os fragmentos de documentos recuperados no banco de dados vetorial que foram utilizados pelo LLM como contexto para a elaboração da resposta.
+ - **RF07**: Limpar banco de dados vetorial. O sistema deve permitir que o usuário remova todos os documentos armazenados no banco de dados vetorial.
 
 ### Requisitos não funcionais
+- **RNF01**: O sistema deve possuir uma interface que facilite a interação do usuário com a aplicação.
+- **RNF02**: O sistema deve ser desenvolvido em linguagem Python.
+- **RNF03**: O sistema deve ser integrado ao Ollama para permitir a utilização de LLMs de forma local.
+- **RNF04**: O sistema deve utilizar o framework Langchain para simplificar a criação da aplicação usando LLMs.
 
 ## Manual de Utilização para Usuários Contemplados
 
