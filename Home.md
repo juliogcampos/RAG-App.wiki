@@ -55,3 +55,9 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 - **RNF04**: O sistema deve utilizar o framework Langchain para simplificar a criação da aplicação usando LLMs.
 
 ## Manual de Utilização para Usuários Contemplados
+
+### Diagrama de Casos de Uso
+
+![Diagrama de Casos de Uso](https://drive.google.com/file/d/15MWb4-pMTLQFNIkIdAEo8rKDKnQ8Di49/view?usp=sharing)
+
+
