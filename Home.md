@@ -37,5 +37,7 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 
 ## Documentação Técnica do Projeto
 
+### Requisitos funcionais e não funcionais
+
 ## Manual de Utilização para Usuários Contemplados
 
