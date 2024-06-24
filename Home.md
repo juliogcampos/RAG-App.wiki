@@ -55,8 +55,6 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 - **RNF04**: O sistema deve utilizar o framework Langchain para simplificar a criação da aplicação usando LLMs.
 - **RNF05**: O sistema deve utilizar um banco de dados vetorial de código aberto.
 
-## Manual de Utilização para Usuários Contemplados
-
 ### Arquitetura de Software
 
 - A figura abaixo apresenta a estrutura principal da aplicação, incluindo seus componentes e relações. O RAG App é o componente central da arquitetura. Ele se conecta ao servidor local do Ollama por meio de uma REST API para obter dados sobre os modelos baixados pelo usuário. Essas informações são utilizadas para carregar a interface da aplicação, permitindo que o usuário selecione um modelo e envie perguntas. Além disso, o sistema é responsável pela criação de um banco de dados vetorial, onde os documentos carregados pelo usuário são armazenados em pedaços menores (chunks).
@@ -80,3 +78,5 @@ As funcionalidades da aplicação bem como a interação do usuário com elas s�
 - **[Chroma DB](https://www.trychroma.com/)**: é um banco de dados vetorial de código aberto que lida com a conversão documentos textuais em embeddings (representações numéricas) automaticamente. Ele é projetado especificamente para armazenar e recuperar embeddings eficientemente, permitindo pesquisas rápidas e precisas em documentos de texto.
 
 - **[Streamlit](https://streamlit.io/)**: é uma biblioteca de código aberto que facilita a criação de aplicações web em Python sem exigir experiência de front-end.
+
+## Manual de Utilização para Usuários Contemplados
