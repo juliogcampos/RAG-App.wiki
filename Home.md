@@ -39,5 +39,9 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 
 ### Requisitos funcionais e não funcionais
 
+ - **RF01**: Carregar arquivos. O sistema deve permitir que o usuário carregue arquivos nos formatos .txt e .pdf.
+
+
+
 ## Manual de Utilização para Usuários Contemplados
 
