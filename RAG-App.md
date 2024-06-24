@@ -1,1 +1,1 @@
-Welcome to the RAG wiki!
+# RAG App
