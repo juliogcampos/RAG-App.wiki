@@ -6,12 +6,13 @@
 
 - A aplicação é direcionada para pesquisadores e usuários leigos. O sistema possui uma interface que possibilita ao usuário carregar documentos privados como arquivos de texto (.txt) e pdfs. Também permite que o usuário faça perguntas sobre os documentos carregados. O sistema gera respostas a partir de recuperação de informações contidas nos documentos.
 
-- O programa foi desenvolvido em linguagem Python, com tecnologias e frameworks de código aberto que estão em constante evolução, acompanhando o estado da arte e, dessa forma, poderá ter uma vida útil de curto a médio prazo. 
+- O programa foi desenvolvido em linguagem Python, com tecnologias e frameworks de código aberto que estão em constante evolução, acompanhando o estado da arte e, dessa forma, poderá ter uma vida útil de curto a médio prazo.
+
+- O sistema foi desenvolvido para funcionar em LLMs de código aberto. Ele condiciona o LLM a responder apenas perguntas relacionadas aos documentos carregados pelo usuário.
 
 ## Visão de Projeto
 
-Esta seção descreve quatro cenários de uso, dois positivos e dois negativos, para ilustrar possíveis interações do usuário com a aplicação.
-
+Esta seção descreve alguns cenários de uso para ilustrar possíveis interações do usuário com a aplicação.
 
 ### Cenário Positivo 1
 
@@ -27,7 +28,12 @@ Pedro é estudante e deseja utilizar o aplicativo RAG para consultar seus docume
 
 ### Cenário Negativo 2
 
-Cíntia é uma advogada que utiliza o aplicativo RAG para consultar documentos jurídicos relevantes para seus casos. Ela carrega diversos contratos, petições e decisões judiciais no sistema e formula perguntas específicas relacionadas a esses documentos. No entanto, em uma ocasião, Cíntia faz uma pergunta sobre um assunto que não está abordado nos documentos carregados. Para sua surpresa, o sistema responde: "Não existem informações sobre os documentos consultados." Cíntia fica perplexa, pois esperava encontrar alguma referência relevante, mas percebe que o aplicativo não possui dados sobre o tema específico de sua pergunta.
+Cíntia é uma advogada que utiliza o aplicativo RAG para consultar documentos jurídicos relevantes para seus casos. Ela carrega diversos contratos, petições e decisões judiciais no sistema e formula perguntas específicas relacionadas a esses documentos. No entanto, em uma ocasião, Cíntia faz uma pergunta sobre um assunto que não está abordado nos documentos carregados. Para sua surpresa, o sistema responde: "Não existem informações sobre os documentos consultados." Cíntia fica decepcionada, pois esperava encontrar alguma referência relevante, mas percebe que o aplicativo não conseguiu recuperar dados sobre o tema específico de sua pergunta.
+
+### Cenário Negativo 3
+
+Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" para aprimorar suas consultas em documentos técnicos. Ele está interessado em aproveitar os recursos avançados do GPT-4 para obter respostas mais precisas. No entanto, ao tentar baixar o GPT-4 no aplicativo, Mário descobre que a aplicação só funciona com modelos de linguagem de código aberto, como "Llama" e "Gemma". Ele fica surpreso e precisa reconsiderar sua estratégia para obter as informações desejadas.
+
 
 ## Documentação Técnica do Projeto
 
