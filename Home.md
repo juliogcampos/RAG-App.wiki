@@ -78,3 +78,5 @@ As funcionalidades da aplicação bem como a interação do usuário com elas s�
 - **[LangChain](https://www.langchain.com/)**: é um framework de código aberto projetado para simplificar a criação de aplicações usando grandes modelos de linguagem (LLMs).
 
 - **[Chroma DB](https://www.trychroma.com/)**: é um banco de dados vetorial de código aberto que lida com a conversão documentos textuais em embeddings (representações numéricas) automaticamente. Ele é projetado especificamente para armazenar e recuperar embeddings eficientemente, permitindo pesquisas rápidas e precisas em documentos de texto.
+
+- **[Streamlit](https://streamlit.io/)**: é uma biblioteca de código aberto que facilita a criação de aplicações web em Python sem exigir experiência de front-end.
