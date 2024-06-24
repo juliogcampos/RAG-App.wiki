@@ -36,7 +36,7 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 
 ## Documentação Técnica do Projeto
 
-### Requisitos funcionais
+### Requisitos Funcionais
 
 - **RF01**: Carregar arquivos. O sistema deve permitir ao usuário carregar arquivos nos formatos .txt e .pdf.
 - **RF02**: Armazenar arquivos. O sistema deve armazenar os arquivos carregados no banco de dados vetorial.
@@ -47,7 +47,7 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 - **RF07**: Visualizar contexto da resposta. O sistema deve permitir que o usuário visualize os fragmentos de documentos recuperados no banco de dados vetorial que foram utilizados pelo LLM como contexto para a elaboração da resposta.
 - **RF08**: Limpar banco de dados vetorial. O sistema deve permitir que o usuário remova todos os documentos armazenados no banco de dados vetorial.
 
-### Requisitos não funcionais
+### Requisitos Não Funcionais
 
 - **RNF01**: O sistema deve possuir uma interface que facilite a interação do usuário com a aplicação.
 - **RNF02**: O sistema deve ser integrado a uma ferramenta que permita executar grandes modelos de linguagem de código aberto em uma CPU.
@@ -56,7 +56,7 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 
 ## Manual de Utilização para Usuários Contemplados
 
-### Arquitetura
+### Arquitetura de Software
 
 ![Arquitetura de software](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZGux7o2dAXsrEKjCTIlrqgbGs7Hh_htJhGbC4J-C2LJl5SuybRw089PPHWrZNIwr02mjbnuGmNxLipEI_0TWYJk-k2-wYyQxUBZmXscz-3J2yVHxen2i1qj6rr5mmF1Eq0nMAVsdYq2ow3DkdGK0-kcPEP7WudjAzO8bMVtwk-2RD40PCQ4O-EUT-oEdr/s1600/arquitetura.drawio.png)
 
