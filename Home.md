@@ -37,11 +37,17 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 
 ## Documentação Técnica do Projeto
 
-### Requisitos funcionais e não funcionais
+### Requisitos funcionais
 
- - **RF01**: Carregar arquivos. O sistema deve permitir que o usuário carregue arquivos nos formatos .txt e .pdf.
+ - **RF01**: Carregar arquivos. O sistema deve permitir ao usuário carregar arquivos nos formatos .txt e .pdf.
+ - **RF02**: Armazenar arquivos. O sistema deve armazenar os arquivos carregados no banco de dados vetorial.
+ - **RF03**: Selecionar um LLM. O sistema deve permitir ao usuário selecionar um LLM.
+ - **RF04**: Apagar banco. O sistema deve permitir que o usuário remova todos os documentos armazenados no banco de dados vetorial.
+ - **RF05**: Fazer pergunta. O sistema deve permitir que o usuário faça uma pergunta sobre os documentos carregados.
+ - **RF06**: Visualizar resposta. O sistema deve permitir que o usuário visualize a resposta feita à aplicação.
+ - **RF07**: Visualizar contexto da resposta. O sistema deve permitir que o usuário visualize os fragmentos de documentos recuperados no banco de dados vetorial que foram utilizados pelo LLM como contexto para a elaboração da resposta.
 
-
+### Requisitos não funcionais
 
 ## Manual de Utilização para Usuários Contemplados
 
