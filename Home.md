@@ -10,7 +10,7 @@
 
 ## Visão de Projeto
 
-- Esta seção descreve quatro cenários de uso da aplicação, dois positivos e dois negativos.
+- Esta seção descreve quatro cenários de uso da aplicação, dois positivos e dois negativos, para ilustrar possíveis interações do usuário com o sistema.
 
 
 ### Cenário Positivo 1
