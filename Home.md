@@ -150,11 +150,15 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 
 ### Diagrama de Casos de Uso
 
+---
+
 As funcionalidades da aplicação bem como a interação do usuário com elas são apresentadas na figura abaixo, que apresenta o diagrama de casos de uso. Na figura, é possível visualizar as interações do usuário com o sistema através de funcionalidades disponibilizadas pela aplicação.
 
 ![Diagrama de Casos de Uso](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkURwObnnvFYMFN_rwRXxWY53BUboS-DnDI_UqZt2NxU5snKKgCtH8KmnBL9vi0SVIk67EozP4Y04-d-EoVNXaSIShG3KtETIY4LkcwAgcZV7vOx0Ay_v5q4hupt_Jwlrx-vb55F3ajvV5OGQfZXwHJYeaMYKScTkDnSxM1IX8tHmWU1NNEBuObLvL6ERc/s1600/diagrama_casos_de_uso.png)
 
 ### Tecnologias
+
+---
 
 - **[Ollama](https://ollama.com/)**: é uma ferramenta de código aberto que permite executar grandes modelos de linguagem (LLMs) de código aberto localmente. Para executar um LLM em um computador ou notebook é preciso ter pelo menos 8 GB de RAM disponível para rodar modelos de sete bilhões de parâmetros (7B).
 
@@ -165,6 +169,8 @@ As funcionalidades da aplicação bem como a interação do usuário com elas s�
 - **[Streamlit](https://streamlit.io/)**: é uma biblioteca de código aberto que facilita a criação de aplicações web em Python sem exigir experiência de front-end.
 
 ### Manual de Utilização para Usuários Contemplados
+
+---
 
 ```markdown
 { 
