@@ -49,11 +49,12 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 
 ### Requisitos Não Funcionais
 
-- **RNF01**: O sistema deve possuir uma interface que facilite a interação do usuário com a aplicação.
-- **RNF02**: O sistema deve ser integrado a uma ferramenta que permita executar grandes modelos de linguagem de código aberto em uma CPU.
-- **RNF03**: O sistema deve ser desenvolvido em linguagem Python.
+- **RNF01**: O sistema deve ser desenvolvido em linguagem Python.
+- **RNF02**: O sistema deve possuir uma interface que facilite a interação do usuário com a aplicação.
+- **RNF03**: O sistema deve ser integrado a uma ferramenta que permita executar grandes modelos de linguagem de código aberto em uma CPU.
 - **RNF04**: O sistema deve utilizar o framework Langchain para simplificar a criação da aplicação usando LLMs.
-- **RNF04**: O sistema deve utilizar o framework Langchain para simplificar a criação da aplicação usando LLMs.
+- **RNF05**: O sistema deve utilizar um banco de dados vetorial de código aberto.
+
 ## Manual de Utilização para Usuários Contemplados
 
 ### Arquitetura de Software
