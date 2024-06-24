@@ -34,24 +34,23 @@ Cíntia é uma advogada que utiliza o aplicativo RAG para consultar documentos j
 
 Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" para aprimorar suas consultas em documentos técnicos. Ele está interessado em aproveitar os recursos avançados do GPT-4 para obter respostas mais precisas. No entanto, ao tentar baixar o GPT-4 no aplicativo, Mário descobre que a aplicação só funciona com modelos de linguagem de código aberto, como "Llama" e "Gemma". Ele fica surpreso e precisa reconsiderar sua estratégia para obter as informações desejadas.
 
-
 ## Documentação Técnica do Projeto
 
 ### Requisitos funcionais
 
- - **RF01**: Carregar arquivos. O sistema deve permitir ao usuário carregar arquivos nos formatos .txt e .pdf.
- - **RF02**: Armazenar arquivos. O sistema deve armazenar os arquivos carregados no banco de dados vetorial.
- - **RF03**: Selecionar um LLM. O sistema deve permitir ao usuário selecionar um LLM.
- - **RF04**: Fazer pergunta. O sistema deve permitir que o usuário faça uma pergunta sobre os documentos carregados.
- - **RF05**: Visualizar resposta. O sistema deve permitir que o usuário visualize a resposta feita à aplicação.
- - **RF06**: Visualizar contexto da resposta. O sistema deve permitir que o usuário visualize os fragmentos de documentos recuperados no banco de dados vetorial que foram utilizados pelo LLM como contexto para a elaboração da resposta.
- - **RF07**: Limpar banco de dados vetorial. O sistema deve permitir que o usuário remova todos os documentos armazenados no banco de dados vetorial.
+- **RF01**: Carregar arquivos. O sistema deve permitir ao usuário carregar arquivos nos formatos .txt e .pdf.
+- **RF02**: Armazenar arquivos. O sistema deve armazenar os arquivos carregados no banco de dados vetorial.
+- **RF03**: Selecionar um LLM. O sistema deve permitir ao usuário selecionar um LLM.
+- **RF04**: Fazer pergunta. O sistema deve permitir que o usuário faça uma pergunta sobre os documentos carregados.
+- **RF05**: Visualizar resposta. O sistema deve permitir que o usuário visualize a resposta feita à aplicação.
+- **RF06**: Visualizar contexto da resposta. O sistema deve permitir que o usuário visualize os fragmentos de documentos recuperados no banco de dados vetorial que foram utilizados pelo LLM como contexto para a elaboração da resposta.
+- **RF07**: Limpar banco de dados vetorial. O sistema deve permitir que o usuário remova todos os documentos armazenados no banco de dados vetorial.
 
 ### Requisitos não funcionais
+
 - **RNF01**: O sistema deve possuir uma interface que facilite a interação do usuário com a aplicação.
 - **RNF02**: O sistema deve ser integrado a uma ferramenta que permita executar grandes modelos de linguagem de código aberto em uma CPU.
 - **RNF03**: O sistema deve ser desenvolvido em linguagem Python.
 - **RNF04**: O sistema deve utilizar o framework Langchain para simplificar a criação da aplicação usando LLMs.
 
 ## Manual de Utilização para Usuários Contemplados
-
