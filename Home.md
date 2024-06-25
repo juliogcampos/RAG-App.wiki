@@ -99,7 +99,7 @@ As funcionalidades da aplicação bem como a interação do usuário com elas s�
 
 ### Testes
 
-Foram realizados testes unitários e de integração na aplicação com a biblioteca **pytest**. A figura abaixo mostra o relatório de cobertura de testes gerado pela biblioteca **pytest-cov**. Com uma taxa geral de 95%, a maioria dos arquivos, funções e classes do código  da aplicação foi testada. 
+Foram realizados testes unitários e de integração na aplicação com a biblioteca **pytest**. A figura abaixo mostra o relatório de cobertura de testes gerado pela biblioteca **pytest-cov**. Com uma taxa geral de 95%, a maioria dos arquivos, funções e classes do código  da aplicação foi testada.
 
 ![Cobertura de testes](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcwixFccCgXT7UUIWK1GrHZ_V1qOa3F_Xh2TbUxx3HISXWt28SCJ60GkUTn-XnaQFcLHWKJoyokoHlIBbQxRN-vF-K0-_jGb9zGZwZO6eUTlCMTYQ_JvEy-FXtfQLWChCEbIdqUD82LCV0fOBEckWoqgnG1ccr71vGZm_yW6SlCdljJ5wJghwpB61jbQ8F/s1600/cobertura_de_testes.png)
 
@@ -113,11 +113,11 @@ Foram realizados testes unitários e de integração na aplicação com a biblio
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   Para [Tarefa A: Carregar Arquivos] faça:
   Passo 1: O usuário navega até a interface de carregamento de arquivos.
-  Passo 2: O usuário clica no botão de "Carregar Arquivo".
+  Passo 2: O usuário clica na área indicada para carregar arquivos".
   Passo 3: O sistema abre uma janela para o usuário selecionar um arquivo de seu dispositivo.
   Passo 4: O usuário seleciona um arquivo no formato .txt ou .pdf e clica em "Abrir".
-  Passo 5: O sistema valida o formato do arquivo.
-  Passo 6: O sistema carrega o arquivo e confirma o carregamento com uma mensagem ao usuário.
+  Passo 5: O usuário clica no botão "Enviar".
+  Passo 6: O sistema carrega o arquivo e recarrega a página automaticamente.
 
   Exceções ou potenciais problemas:
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -132,6 +132,7 @@ Foram realizados testes unitários e de integração na aplicação com a biblio
   Passo 1: Após carregar o arquivo, o sistema processa e extrai o conteúdo do arquivo.
   Passo 2: O sistema converte o conteúdo em vetores.
   Passo 3: O sistema armazena esses vetores no banco de dados vetorial.
+  Passo 4: O sistema exibe no widget do banco de dados vetorial o nome do arquivo carregado.
 
   Exceções ou potenciais problemas:
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -145,42 +146,41 @@ Foram realizados testes unitários e de integração na aplicação com a biblio
   Para [Tarefa C: Selecionar um LLM] faça:
   Passo 1: O usuário acessa a interface de seleção de LLM.
   Passo 2: O usuário escolhe um LLM da lista fornecida.
-  Passo 3: O usuário confirma a seleção clicando em "Selecionar".
 
   Para [Tarefa D: Enviar Pergunta] faça:
   Passo 1: O usuário navega até a interface de perguntas.
   Passo 2: O usuário insere a pergunta no campo apropriado.
-  Passo 3: O usuário clica no botão "Enviar".
+  Passo 3: O usuário clica no botão "Enter" para enviar a pergunta.
   Passo 4: O sistema processa a pergunta e busca respostas no banco de dados vetorial utilizando o LLM selecionado.
 
   Exceções ou potenciais problemas:
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-  Se [Condição Prevista C1: Pergunta não compreendida pelo LLM]
+  Se [Condição Prevista C1: LLM] não é capaz de responder a pergunta do usuário
      {
      Então faça: 
-     Passo 1: Exibir mensagem sugerindo ao usuário reformular a pergunta.
-     É porque: A pergunta pode estar mal formulada ou fora do escopo do LLM. 
+     Passo 1: Exibir mensagem ao usuário informando que não foi possível responder a pergunta.
+     É porque: A pergunta pode estar mal formulada ou não foi possível encontrar informações sobre os documentos carregados. 
      } 
 
   Para [Tarefa E: Visualizar Resposta] faça:
   Passo 1: Após processar a pergunta, o sistema exibe a resposta na interface do usuário.
   Passo 2: O usuário visualiza a resposta apresentada.
 
-  Para [Tarefa F: Armazenar Histórico de Perguntas] faça:
-  Passo 1: Após responder a pergunta, o sistema armazena a pergunta e a resposta no histórico da sessão do usuário.
-  Passo 2: O usuário pode acessar o histórico a qualquer momento durante a sessão.
-
-  Para [Tarefa G: Visualizar Contexto da Resposta] faça:
+  Para [Tarefa F: Visualizar Contexto da Resposta] faça:
   Passo 1: O sistema exibe a resposta ao usuário.
   Passo 2: Junto à resposta, o sistema apresenta os fragmentos de documentos utilizados como contexto.
   Passo 3: O usuário pode visualizar esses fragmentos para entender melhor a resposta.
 
+  Para [Tarefa G: Armazenar Histórico de Perguntas] faça:
+  Passo 1: Após responder a pergunta, o sistema armazena a pergunta e a resposta no histórico da sessão do usuário.
+  Passo 2: O usuário pode visualizar o histórico de perguntas respondidas pela aplicação na interface.
+
   Para [Tarefa H: Limpar Banco de Dados Vetorial] faça:
   Passo 1: O usuário navega até a interface de gerenciamento do banco de dados vetorial.
-  Passo 2: O usuário clica no botão "Limpar Banco de Dados".
-  Passo 3: O sistema solicita confirmação do usuário.
-  Passo 4: O usuário confirma a ação.
-  Passo 5: O sistema remove todos os documentos do banco de dados vetorial.
+  Passo 2: O usuário clica no botão "Limpar banco".
+  Passo 3: O sistema remove todos os documentos do banco de dados vetorial.
+  Passo 4: O sistema envia uma mensagem de confirmação para o usuário.
+  Passo 5: O sistema recarrega a interface automaticamente.
 
   Exceções ou potenciais problemas:
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
