@@ -83,7 +83,7 @@ O Ollama é o componente responsável pelo processamento das consultas e geraç�
 
 As funcionalidades da aplicação bem como a interação do usuário com elas são apresentadas na figura abaixo, que apresenta o diagrama de casos de uso. Na figura, é possível visualizar as interações do usuário com o sistema através de funcionalidades disponibilizadas pela aplicação.
 
-![Diagrama de Casos de Uso](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCKVgALX_dD_jq8ZeAFiPnuP9-xiE8uJX5At387UiX2_piA6qpDGrNqT3C7ASksDMIcLM3nGVUeabJVXTBPppoWTonph3sQ0Y2WsdiblyBDgvvdGyyF0wMhTaTGAa8RjT4ytk14mR7rfMLktDq-0WFP3lQwA6oEZfBlEjRVOXGBLwApn76nBx-wjb0CD8A/s1600/diagrama_casos_de_uso.png)
+![Diagrama de Casos de Uso](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5gjdIQ3KATIYHlm_fDSlxHW5UCrKeJkqhoAs52p2r5307EH_0TCCc9A2DfOGCJus1LxhqDoEpWEb20bjD4ZBsSnV1SzYwE9MIqQ6UBkzUYBwRGicMnbstgrU5DdK8nzspBNv6fvYvmUzD5gbGgWvWlmnpsBp1WOsKzlkfIGU_3dk5n2T0epriKxsQJhF6/s1600/diagrama_casos_de_uso.png)
 
 ---
 
