@@ -26,7 +26,7 @@ Maria trabalha como pesquisadora em uma universidade e utiliza o ChatGPT para fa
 
 ---
 
-### Cenário Negativo 2
+### Cenário Negativo 1
 
 Pedro é estudante e deseja utilizar o aplicativo RAG para consultar seus documentos pessoais. No entanto, ao tentar carregar os documentos, ele se depara com uma restrição: o sistema permite apenas o carregamento de arquivos nos formatos TXT e PDF. Infelizmente, os documentos de Pedro estão em formatos diferentes, como Word, planilhas e arquivos JSON. Ele fica frustrado por não conseguir utilizar o aplicativo da mesma forma que Maria e precisa encontrar uma solução alternativa para suas consultas.
 
