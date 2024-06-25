@@ -195,3 +195,11 @@ Foram realizados testes unitários e de integração na aplicação com a biblio
      } 
 }
 ```
+
+### Interface de Usuário
+
+![Interface do RAG App](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJPl6vTw88jIYvX9ZHfLJZ8YEUimLT6vnHWWHdwUrWxY-BxbGmdzG2JC1cIF3umMW0noXzKH152qwHll29Q0O7VYOpSa9NAElx2tjDaSJVxEJkz2NYXFTNILvApApMDeJcYvjeiWR9oDTTmzTldEIEeF0C8Ye_UmX5_FJex29k8Ipk6vpQY6vIMi-irYfl/s1600/interface.png)
+
+![Interface do RAG App](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhn7OdZIClBYfLTqmxIyupZtbM3URYZPPTBk8Wq9483IVD-75YAhiH7kd4xYxCyGl5MA4VKfxSZou3P9F_23cXAHJqtrM4PHy5jtGzLC8mFEG87i-w2migrmWdkwpAJ0H7mbN6c_WDqhW-8KsgNcRfH141Vwga1CRt97hCAHpZYokVBqpWmQ-aDTRycFClN/s1600/resposta.png)
+
+
