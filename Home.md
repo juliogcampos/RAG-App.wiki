@@ -101,7 +101,7 @@ As funcionalidades da aplicação bem como a interação do usuário com elas s�
 
 Foram realizados testes unitários e de integração na aplicação com a biblioteca **pytest**. A figura abaixo mostra o relatório de cobertura de testes gerado pela biblioteca **pytest-cov**. Com uma taxa geral de 95%, a maioria dos arquivos, funções e classes do código  da aplicação foi testada.
 
-![Cobertura de testes](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcwixFccCgXT7UUIWK1GrHZ_V1qOa3F_Xh2TbUxx3HISXWt28SCJ60GkUTn-XnaQFcLHWKJoyokoHlIBbQxRN-vF-K0-_jGb9zGZwZO6eUTlCMTYQ_JvEy-FXtfQLWChCEbIdqUD82LCV0fOBEckWoqgnG1ccr71vGZm_yW6SlCdljJ5wJghwpB61jbQ8F/s1600/cobertura_de_testes.png)
+![Cobertura de testes](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPwJu29kIzNJVOc3BzOlgSB9tSGp7C3VyymhnNF4a7qQH_q9NtceHmqVvqZZTqRDvFMGsdTW2QvZ_sl10074RL76sR2MbjPrDSfX8bLb1kSQQJtv-Blt-SbSD0a9huqkxwMedYOcphyphenhyphenUOq1wuDqz9GlOX168Xu5lk6RrPfGGkozkAhaPOOjrYzjxerxz4w/s1600/Captura%20de%20tela%202024-06-25%20094501.png)
 
 ---
 
