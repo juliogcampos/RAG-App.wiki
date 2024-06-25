@@ -2,6 +2,8 @@
 
 ## Breve Descrição
 
+![Interface do RAG App](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhn7OdZIClBYfLTqmxIyupZtbM3URYZPPTBk8Wq9483IVD-75YAhiH7kd4xYxCyGl5MA4VKfxSZou3P9F_23cXAHJqtrM4PHy5jtGzLC8mFEG87i-w2migrmWdkwpAJ0H7mbN6c_WDqhW-8KsgNcRfH141Vwga1CRt97hCAHpZYokVBqpWmQ-aDTRycFClN/s1600/resposta.png)
+
 - O RAG App é uma aplicação de IA generativa que implementa a técnica de RAG (Retrieval-Augmented Generation) para adicionar dados privados a um LLM. Permite realizar pesquisas em documentos privados usando um grande modelo de linguagem (LLM) de código aberto.
 
 - A aplicação é direcionada para pesquisadores e usuários leigos. O sistema possui uma interface que possibilita ao usuário carregar documentos privados como arquivos de texto (.txt) e pdfs. Também permite que o usuário faça perguntas sobre os documentos carregados. O sistema gera respostas a partir de recuperação de informações contidas nos documentos.
