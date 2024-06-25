@@ -100,6 +100,9 @@ As funcionalidades da aplicação bem como a interação do usuário com elas s�
 - **[Streamlit](https://streamlit.io/)**: é uma biblioteca de código aberto que facilita a criação de aplicações web em Python sem exigir experiência de front-end.
 
 ### Testes
+---
+
+Foram realizados testes unitários e de integração na aplicação com a biblioteca **pytest**. A figura abaixo mostra o relatório de cobertura de testes gerado pela biblioteca **pytest-cov**. Com uma taxa geral de 95%, a maioria das partes do código foi testada, um resultado positivo. 
 
 ![Cobertura de testes](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcwixFccCgXT7UUIWK1GrHZ_V1qOa3F_Xh2TbUxx3HISXWt28SCJ60GkUTn-XnaQFcLHWKJoyokoHlIBbQxRN-vF-K0-_jGb9zGZwZO6eUTlCMTYQ_JvEy-FXtfQLWChCEbIdqUD82LCV0fOBEckWoqgnG1ccr71vGZm_yW6SlCdljJ5wJghwpB61jbQ8F/s1600/cobertura_de_testes.png)
 
