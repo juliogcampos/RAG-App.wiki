@@ -75,7 +75,7 @@ A figura abaixo apresenta a estrutura principal da aplicação, incluindo seus c
 
 O Ollama é o componente responsável pelo processamento das consultas e geração de respostas com base no LLM. Essa ferramenta permite baixar grandes modelos de linguagem de código aberto e executá-los localmente.
 
-![Arquitetura de software](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZGux7o2dAXsrEKjCTIlrqgbGs7Hh_htJhGbC4J-C2LJl5SuybRw089PPHWrZNIwr02mjbnuGmNxLipEI_0TWYJk-k2-wYyQxUBZmXscz-3J2yVHxen2i1qj6rr5mmF1Eq0nMAVsdYq2ow3DkdGK0-kcPEP7WudjAzO8bMVtwk-2RD40PCQ4O-EUT-oEdr/s1600/arquitetura.drawio.png)
+![Arquitetura de software](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVEBTXynENBh8p_X7A4cPVqSBWpC697wmR1KY8KJpBe-KiReabE_j53ba0iMUVhWwqA9a5eifeczjL3lOdNJA77AHs3ZxcESdk4L0Q4pNTFZBFek7ccPB59VkmrytLx75d1NofwSJLw2-Pdf5DixW8cUq9mGUVQroEybpIoAxejE40Y0yEbdU8KLfS87y8/s1600/arquitetura.png)
 
 ---
 
@@ -83,7 +83,7 @@ O Ollama é o componente responsável pelo processamento das consultas e geraç�
 
 As funcionalidades da aplicação bem como a interação do usuário com elas são apresentadas na figura abaixo, que apresenta o diagrama de casos de uso. Na figura, é possível visualizar as interações do usuário com o sistema através de funcionalidades disponibilizadas pela aplicação.
 
-![Diagrama de Casos de Uso](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkURwObnnvFYMFN_rwRXxWY53BUboS-DnDI_UqZt2NxU5snKKgCtH8KmnBL9vi0SVIk67EozP4Y04-d-EoVNXaSIShG3KtETIY4LkcwAgcZV7vOx0Ay_v5q4hupt_Jwlrx-vb55F3ajvV5OGQfZXwHJYeaMYKScTkDnSxM1IX8tHmWU1NNEBuObLvL6ERc/s1600/diagrama_casos_de_uso.png)
+![Diagrama de Casos de Uso](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCKVgALX_dD_jq8ZeAFiPnuP9-xiE8uJX5At387UiX2_piA6qpDGrNqT3C7ASksDMIcLM3nGVUeabJVXTBPppoWTonph3sQ0Y2WsdiblyBDgvvdGyyF0wMhTaTGAa8RjT4ytk14mR7rfMLktDq-0WFP3lQwA6oEZfBlEjRVOXGBLwApn76nBx-wjb0CD8A/s1600/diagrama_casos_de_uso.png)
 
 ---
 
