@@ -4,13 +4,13 @@
 
 ![Interface do RAG App](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhn7OdZIClBYfLTqmxIyupZtbM3URYZPPTBk8Wq9483IVD-75YAhiH7kd4xYxCyGl5MA4VKfxSZou3P9F_23cXAHJqtrM4PHy5jtGzLC8mFEG87i-w2migrmWdkwpAJ0H7mbN6c_WDqhW-8KsgNcRfH141Vwga1CRt97hCAHpZYokVBqpWmQ-aDTRycFClN/s1600/resposta.png)
 
-- O RAG App é uma aplicação de IA generativa que implementa a técnica de RAG (Retrieval-Augmented Generation) para adicionar dados privados a um LLM. Permite realizar pesquisas em documentos privados usando um grande modelo de linguagem (LLM) de código aberto.
+O RAG App é uma aplicação de IA generativa que implementa a técnica de RAG (Retrieval-Augmented Generation) para adicionar dados privados a um LLM. Permite realizar pesquisas em documentos privados usando um grande modelo de linguagem (LLM) de código aberto.
 
-- A aplicação é direcionada para pesquisadores e usuários leigos. O sistema possui uma interface que possibilita ao usuário carregar documentos privados como arquivos de texto (.txt) e pdfs. Também permite que o usuário faça perguntas sobre os documentos carregados. O sistema gera respostas a partir de recuperação de informações contidas nos documentos.
+A aplicação é direcionada para pesquisadores e usuários leigos. O sistema possui uma interface que possibilita ao usuário carregar documentos privados como arquivos de texto (.txt) e pdfs. Também permite que o usuário faça perguntas sobre os documentos carregados. O sistema gera respostas a partir de recuperação de informações contidas nos documentos.
 
-- Vale ressaltar que a aplicação foi desenvolvida para realizar RAG apenas em LLMs de código aberto. Outro ponto a ser considerado é que o programa condiciona o LLM a responder perguntas relacionadas apenas aos documentos carregados pelo usuário. Ele não permite que o modelo responda perguntas sobre informações que não estão presentes nos documentos.
+Vale ressaltar que a aplicação foi desenvolvida para realizar RAG apenas em LLMs de código aberto. Outro ponto a ser considerado é que o programa condiciona o LLM a responder perguntas relacionadas apenas aos documentos carregados pelo usuário. Ele não permite que o modelo responda perguntas sobre informações que não estão presentes nos documentos.
 
-- O sistema foi desenvolvido em linguagem Python, com tecnologias e frameworks de código aberto que estão em constante evolução, acompanhando o estado da arte.
+O sistema foi desenvolvido em linguagem Python, com tecnologias e frameworks de código aberto que estão em constante evolução, acompanhando o estado da arte.
 
 ## Visão de Projeto
 
@@ -71,9 +71,9 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 
 ### Arquitetura de Software
 
-- A figura abaixo apresenta a estrutura principal da aplicação, incluindo seus componentes e relações. O RAG App é o componente central da arquitetura. Ele se conecta ao servidor local do Ollama por meio de uma REST API para obter dados sobre os modelos baixados pelo usuário. Essas informações são utilizadas para carregar a interface da aplicação, permitindo que o usuário selecione um modelo e envie perguntas. Além disso, o sistema é responsável pela criação de um banco de dados vetorial, onde os documentos carregados pelo usuário são armazenados em pedaços menores (chunks).
+A figura abaixo apresenta a estrutura principal da aplicação, incluindo seus componentes e relações. O RAG App é o componente central da arquitetura. Ele se conecta ao servidor local do Ollama por meio de uma REST API para obter dados sobre os modelos baixados pelo usuário. Essas informações são utilizadas para carregar a interface da aplicação, permitindo que o usuário selecione um modelo e envie perguntas. Além disso, o sistema é responsável pela criação de um banco de dados vetorial, onde os documentos carregados pelo usuário são armazenados em pedaços menores (chunks).
 
-- O Ollama é o componente responsável pelo processamento das consultas e geração de respostas com base no LLM. Essa ferramenta permite baixar grandes modelos de linguagem de código aberto e executá-los localmente.
+O Ollama é o componente responsável pelo processamento das consultas e geração de respostas com base no LLM. Essa ferramenta permite baixar grandes modelos de linguagem de código aberto e executá-los localmente.
 
 ![Arquitetura de software](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZGux7o2dAXsrEKjCTIlrqgbGs7Hh_htJhGbC4J-C2LJl5SuybRw089PPHWrZNIwr02mjbnuGmNxLipEI_0TWYJk-k2-wYyQxUBZmXscz-3J2yVHxen2i1qj6rr5mmF1Eq0nMAVsdYq2ow3DkdGK0-kcPEP7WudjAzO8bMVtwk-2RD40PCQ4O-EUT-oEdr/s1600/arquitetura.drawio.png)
 
@@ -101,7 +101,7 @@ As funcionalidades da aplicação bem como a interação do usuário com elas s�
 
 ### Testes
 
-Foram realizados testes unitários e de integração na aplicação com a biblioteca **pytest**. A figura abaixo mostra o relatório de cobertura de testes gerado pela biblioteca **pytest-cov**. Com uma taxa geral de 95%, a maioria dos arquivos, funções e classes do código  da aplicação foi testada.
+Foram realizados testes unitários, de integração e de interface na aplicação com a biblioteca **pytest**. A figura abaixo mostra o relatório de cobertura de testes gerado pela biblioteca **pytest-cov**. Com uma taxa geral de 95%, a maioria dos arquivos, funções e classes do código da aplicação foi testada.
 
 ![Cobertura de testes](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPwJu29kIzNJVOc3BzOlgSB9tSGp7C3VyymhnNF4a7qQH_q9NtceHmqVvqZZTqRDvFMGsdTW2QvZ_sl10074RL76sR2MbjPrDSfX8bLb1kSQQJtv-Blt-SbSD0a9huqkxwMedYOcphyphenhyphenUOq1wuDqz9GlOX168Xu5lk6RrPfGGkozkAhaPOOjrYzjxerxz4w/s1600/Captura%20de%20tela%202024-06-25%20094501.png)
 
@@ -199,8 +199,6 @@ Foram realizados testes unitários e de integração na aplicação com a biblio
 ---
 
 ### Interface de Usuário
-
-
 
 ![Interface do RAG App](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJPl6vTw88jIYvX9ZHfLJZ8YEUimLT6vnHWWHdwUrWxY-BxbGmdzG2JC1cIF3umMW0noXzKH152qwHll29Q0O7VYOpSa9NAElx2tjDaSJVxEJkz2NYXFTNILvApApMDeJcYvjeiWR9oDTTmzTldEIEeF0C8Ye_UmX5_FJex29k8Ipk6vpQY6vIMi-irYfl/s1600/interface.png)
 _Visão geral da aplicação_
