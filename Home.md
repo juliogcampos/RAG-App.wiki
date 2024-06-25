@@ -16,39 +16,35 @@ Esta seção descreve alguns cenários de uso para ilustrar possíveis interaç�
 
 ### Cenário Positivo 1
 
----
-
 João utiliza um modelo de linguagem de código aberto em uma empresa privada. Esse modelo não foi treinado com dados específicos da empresa em que ele trabalha. João deseja consultar um grande número de documentos em PDF para obter informações relevantes. Para isso, ele abre o aplicativo RAG, carrega os documentos no sistema e formula perguntas relacionadas aos documentos. Ele aguarda o processamento da pergunta e, em seguida, recebe a resposta na tela do computador.
+
+---
 
 ### Cenário Positivo 2
 
----
-
 Maria trabalha como pesquisadora em uma universidade e utiliza o ChatGPT para fazer consultas em seus documentos pessoais. Ela possui uma coleção de artigos acadêmicos, teses e relatórios armazenados em formato PDF. Para obter informações relevantes, Maria abre o aplicativo RAG, carrega seus documentos no sistema e formula perguntas relacionadas as suas pesquisas. Ela aguarda ansiosamente enquanto o sistema processa suas consultas e exibe as respostas na tela do computador.
 
-### Cenário Negativo 2
-
 ---
+
+### Cenário Negativo 2
 
 Pedro é estudante e deseja utilizar o aplicativo RAG para consultar seus documentos pessoais. No entanto, ao tentar carregar os documentos, ele se depara com uma restrição: o sistema permite apenas o carregamento de arquivos nos formatos TXT e PDF. Infelizmente, os documentos de Pedro estão em formatos diferentes, como Word, planilhas e arquivos JSON. Ele fica frustrado por não conseguir utilizar o aplicativo da mesma forma que Maria e precisa encontrar uma solução alternativa para suas consultas.
 
-### Cenário Negativo 2
-
 ---
+
+### Cenário Negativo 2
 
 Cíntia é uma advogada que utiliza o aplicativo RAG para consultar documentos jurídicos relevantes para seus casos. Ela carrega diversos contratos, petições e decisões judiciais no sistema e formula perguntas específicas relacionadas a esses documentos. No entanto, em uma ocasião, Cíntia faz uma pergunta sobre um assunto que não está abordado nos documentos carregados. Para sua surpresa, o sistema responde: "Não existem informações sobre os documentos consultados." Cíntia fica decepcionada, pois esperava encontrar alguma referência relevante, mas percebe que o aplicativo não conseguiu recuperar dados sobre o tema específico de sua pergunta.
 
-### Cenário Negativo 3
-
 ---
+
+### Cenário Negativo 3
 
 Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" para aprimorar suas consultas em documentos técnicos. Ele está interessado em aproveitar os recursos avançados do GPT-4 para obter respostas mais precisas. No entanto, ao tentar baixar o GPT-4 no aplicativo, Mário descobre que a aplicação só funciona com modelos de linguagem de código aberto, como "Llama" e "Gemma". Ele fica surpreso e precisa reconsiderar sua estratégia para obter as informações desejadas.
 
 ## Documentação Técnica do Projeto
 
 ### Requisitos Funcionais
-
----
 
 - **RF01**: Carregar arquivos. O sistema deve permitir ao usuário carregar arquivos nos formatos .txt e .pdf.
 - **RF02**: Armazenar arquivos. O sistema deve armazenar os arquivos carregados no banco de dados vetorial.
@@ -59,9 +55,9 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 - **RF07**: Visualizar contexto da resposta. O sistema deve permitir que o usuário visualize os fragmentos de documentos recuperados no banco de dados vetorial que foram utilizados pelo LLM como contexto para a elaboração da resposta.
 - **RF08**: Limpar banco de dados vetorial. O sistema deve permitir que o usuário remova todos os documentos armazenados no banco de dados vetorial.
 
-### Requisitos Não Funcionais
-
 ---
+
+### Requisitos Não Funcionais
 
 - **RNF01**: O sistema deve ser desenvolvido em linguagem Python.
 - **RNF02**: O sistema deve possuir uma interface que facilite a interação do usuário com a aplicação.
@@ -69,9 +65,9 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 - **RNF04**: O sistema deve utilizar o framework Langchain para simplificar a criação da aplicação usando LLMs.
 - **RNF05**: O sistema deve utilizar um banco de dados vetorial de código aberto.
 
-### Arquitetura de Software
-
 ---
+
+### Arquitetura de Software
 
 - A figura abaixo apresenta a estrutura principal da aplicação, incluindo seus componentes e relações. O RAG App é o componente central da arquitetura. Ele se conecta ao servidor local do Ollama por meio de uma REST API para obter dados sobre os modelos baixados pelo usuário. Essas informações são utilizadas para carregar a interface da aplicação, permitindo que o usuário selecione um modelo e envie perguntas. Além disso, o sistema é responsável pela criação de um banco de dados vetorial, onde os documentos carregados pelo usuário são armazenados em pedaços menores (chunks).
 
@@ -79,17 +75,17 @@ Mário é um desenvolvedor de software que deseja utilizar o aplicativo "RAG" pa
 
 ![Arquitetura de software](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZGux7o2dAXsrEKjCTIlrqgbGs7Hh_htJhGbC4J-C2LJl5SuybRw089PPHWrZNIwr02mjbnuGmNxLipEI_0TWYJk-k2-wYyQxUBZmXscz-3J2yVHxen2i1qj6rr5mmF1Eq0nMAVsdYq2ow3DkdGK0-kcPEP7WudjAzO8bMVtwk-2RD40PCQ4O-EUT-oEdr/s1600/arquitetura.drawio.png)
 
-### Diagrama de Casos de Uso
-
 ---
+
+### Diagrama de Casos de Uso
 
 As funcionalidades da aplicação bem como a interação do usuário com elas são apresentadas na figura abaixo, que apresenta o diagrama de casos de uso. Na figura, é possível visualizar as interações do usuário com o sistema através de funcionalidades disponibilizadas pela aplicação.
 
 ![Diagrama de Casos de Uso](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkURwObnnvFYMFN_rwRXxWY53BUboS-DnDI_UqZt2NxU5snKKgCtH8KmnBL9vi0SVIk67EozP4Y04-d-EoVNXaSIShG3KtETIY4LkcwAgcZV7vOx0Ay_v5q4hupt_Jwlrx-vb55F3ajvV5OGQfZXwHJYeaMYKScTkDnSxM1IX8tHmWU1NNEBuObLvL6ERc/s1600/diagrama_casos_de_uso.png)
 
-### Tecnologias
-
 ---
+
+### Tecnologias
 
 - **[Ollama](https://ollama.com/)**: é uma ferramenta de código aberto que permite executar grandes modelos de linguagem (LLMs) de código aberto localmente. Para executar um LLM em um computador ou notebook é preciso ter pelo menos 8 GB de RAM disponível para rodar modelos de sete bilhões de parâmetros (7B).
 
@@ -99,16 +95,17 @@ As funcionalidades da aplicação bem como a interação do usuário com elas s�
 
 - **[Streamlit](https://streamlit.io/)**: é uma biblioteca de código aberto que facilita a criação de aplicações web em Python sem exigir experiência de front-end.
 
-### Testes
 ---
+
+### Testes
 
 Foram realizados testes unitários e de integração na aplicação com a biblioteca **pytest**. A figura abaixo mostra o relatório de cobertura de testes gerado pela biblioteca **pytest-cov**. Com uma taxa geral de 95%, a maioria dos arquivos, funções e classes do código foi testada. 
 
 ![Cobertura de testes](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcwixFccCgXT7UUIWK1GrHZ_V1qOa3F_Xh2TbUxx3HISXWt28SCJ60GkUTn-XnaQFcLHWKJoyokoHlIBbQxRN-vF-K0-_jGb9zGZwZO6eUTlCMTYQ_JvEy-FXtfQLWChCEbIdqUD82LCV0fOBEckWoqgnG1ccr71vGZm_yW6SlCdljJ5wJghwpB61jbQ8F/s1600/cobertura_de_testes.png)
 
-### Manual de Utilização para Usuários Contemplados
-
 ---
+
+### Manual de Utilização para Usuários Contemplados
 
 ```markdown
 { 
