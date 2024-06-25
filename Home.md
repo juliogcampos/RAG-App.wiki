@@ -196,12 +196,15 @@ Foram realizados testes unitários e de integração na aplicação com a biblio
 }
 ```
 
+---
+
 ### Interface de Usuário
 
 ![Interface do RAG App](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJPl6vTw88jIYvX9ZHfLJZ8YEUimLT6vnHWWHdwUrWxY-BxbGmdzG2JC1cIF3umMW0noXzKH152qwHll29Q0O7VYOpSa9NAElx2tjDaSJVxEJkz2NYXFTNILvApApMDeJcYvjeiWR9oDTTmzTldEIEeF0C8Ye_UmX5_FJex29k8Ipk6vpQY6vIMi-irYfl/s1600/interface.png)
+_Visão geral da aplicação_
 
 ![Interface do RAG App](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhn7OdZIClBYfLTqmxIyupZtbM3URYZPPTBk8Wq9483IVD-75YAhiH7kd4xYxCyGl5MA4VKfxSZou3P9F_23cXAHJqtrM4PHy5jtGzLC8mFEG87i-w2migrmWdkwpAJ0H7mbN6c_WDqhW-8KsgNcRfH141Vwga1CRt97hCAHpZYokVBqpWmQ-aDTRycFClN/s1600/resposta.png)
+_Visão de uma resposta do sistema_
 
 ![Visualização de contexto da resposta](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0g4gD-xr65NXRrhnyj45Imy6xADlGCWVoXREdsjGeknR1PYS92EAI46_lw_uab550HrMRpNo2MykEww8HO0BR1COVnpDFF1NREPZKePQj-qfgNB1gHnGEXimvur1YSfJM_s0yc9asabl91VaexqZsvzCHNttpgXnwfPrGNifhhDmjqZapnqxd7EE0L64v/s1600/contexto_da_resposta.png)
-
-> Visualização de contexto da resposta
+_Visualização de contexto da resposta_
