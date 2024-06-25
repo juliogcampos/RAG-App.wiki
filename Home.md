@@ -115,9 +115,10 @@ Foram realizados testes unitários e de integração na aplicação com a biblio
   Passo 1: O usuário navega até a interface de carregamento de arquivos.
   Passo 2: O usuário clica na área indicada para carregar arquivos".
   Passo 3: O sistema abre uma janela para o usuário selecionar um arquivo de seu dispositivo.
-  Passo 4: O usuário seleciona um arquivo no formato .txt ou .pdf e clica em "Abrir".
+  Passo 4: O usuário seleciona um ou mais arquivos nos formatos .txt ou .pdf e clica em "Abrir".
   Passo 5: O usuário clica no botão "Enviar".
-  Passo 6: O sistema carrega o arquivo e recarrega a página automaticamente.
+  Passo 6: O sistema exibe a mensagem "Carregando e adicionando arquivos ao banco".
+  Passo 7: O sistema conclui o carregamento e armazenamento de arquivos e recarrega a página.
 
   Exceções ou potenciais problemas:
   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
